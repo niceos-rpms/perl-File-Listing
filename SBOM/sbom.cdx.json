@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-Listing"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-Listing",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-Listing"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "37386e06470b28947dc88dc61cd6fc2f533374804bd3695008f9850f3e7c22c4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "870d2b59ba8a4b5b2116e78fc5ca426f304a001604c9c9e511e3a350967e6ef6"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-Listing@6.16-1",
+      "type": "library",
+      "version": "6.16-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "189b3a13fc0a1ba412b9d9ec5901e9e5e444cc746b9f0156d4399370d33655c6"
+        }
+      ],
+      "name": "File-Listing-6.16.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-Listing-6.16.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "File-Listing-6.16.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-Listing"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-Listing",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-Listing"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "37386e06470b28947dc88dc61cd6fc2f533374804bd3695008f9850f3e7c22c4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "870d2b59ba8a4b5b2116e78fc5ca426f304a001604c9c9e511e3a350967e6ef6"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-Listing@6.16-1",
+      "type": "library",
+      "version": "6.16-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

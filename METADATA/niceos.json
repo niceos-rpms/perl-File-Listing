@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-file-listing:perl-file-listing:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(HTTP::Date)",
+      "perl(Test::More) >= 0.98"
+    ],
+    "Conflicts": [
+      "perl-libwww-perl < 6"
+    ],
+    "Requires": [
+      "perl(Test::Harness)",
+      "perl-File-Listing = 6.16-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-File-Listing@6.16-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "870d2b59ba8a4b5b2116e78fc5ca426f304a001604c9c9e511e3a350967e6ef6",
+  "metadata_format": 2,
+  "package_dir": "perl-File-Listing",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-File-Listing.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "File-Listing-6.16.tar.gz",
+        "gost12": "6b3f6f67c166b644032e8b49ba420088a49483a118df4f4ac734902797dca9e8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "File-Listing-6.16.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-Listing-6.16.tar.gz",
+        "sha256": "189b3a13fc0a1ba412b9d9ec5901e9e5e444cc746b9f0156d4399370d33655c6",
+        "size": 78506,
+        "token": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-Listing-6.16.tar.gz",
+        "wanted": "File-Listing-6.16.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "6.16-1",
+    "gost12": "784e64119623fb051f3922ec7212ef1ecbc85ff80204be373042248d3fe658b2",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-File-Listing",
+    "preprocessed_sha256": "5676756e0d4c90a2a439a92c4dd31c3fe34b95479edc451fa459f79bbb88025d",
+    "release": "1",
+    "sha256": "37386e06470b28947dc88dc61cd6fc2f533374804bd3695008f9850f3e7c22c4",
+    "summary": "Parse directory listing",
+    "url": "https://metacpan.org/release/File-Listing",
+    "version": "6.16"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
